@@ -52,3 +52,11 @@ Carlsten et al.在他们的工作中提出一个mining gap存在的猜想：用�
 
 
 # 关于Web3分布式系统中的问题：
+
+
+## 2024/9/5
+### Zuo W, et al. Set in stone: Analysis of an immutable web3 social media platform WWW'23
+
+# 一个在基于Web3的去中心化社交网络上进行社会计算与社交图结构分析的数据挖掘工作
+
+# 解释了社交活动与经济影响的关系、Web3社交网络的独特属性；基于memo.cash对所谓的“Web3去中心化”社交网络的去中心化的真实性进行研究
