@@ -42,6 +42,8 @@ Carlsten et al.在他们的工作中提出一个mining gap存在的猜想：用�
 ## 2024/2/18
 ### [2].Z. Shae and J. J. P. Tsai, "On the Design of a Blockchain Platform for Clinical Trial and Precision Medicine," 2017 IEEE 37th International Conference on Distributed Computing Systems (ICDCS), Atlanta, GA, USA, 2017, pp. 1972-1980, doi: 10.1109/ICDCS.2017.61.
 
+区块链在医疗领域对用户隐私和数据保护的应用
+
 ## 2024/9/5
 ### Zuo W, et al. Set in stone: Analysis of an immutable web3 social media platform WWW'23
 
