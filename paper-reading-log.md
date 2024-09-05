@@ -1,5 +1,3 @@
-# 关于区块链是什么的related work：
-
 ## 2024/2/16
 ### [1].TSABARY I, EYAL I. The gap game[C]//ACM SIGSAC conference on Computer and Communications Security (CCS). Toronto, Canada: ACM, 2018.
 
@@ -41,22 +39,20 @@ Carlsten et al.在他们的工作中提出一个mining gap存在的猜想：用�
 
 本文灵活利用了指数分布的性质和计算方法，为场景设置、参数分析和仿真计算提供了可靠的简洁的理论参考。
 
-
-# 关于区块链解决各个行业的安全挑战的思路的related work：
-
 ## 2024/2/18
 ### [2].Z. Shae and J. J. P. Tsai, "On the Design of a Blockchain Platform for Clinical Trial and Precision Medicine," 2017 IEEE 37th International Conference on Distributed Computing Systems (ICDCS), Atlanta, GA, USA, 2017, pp. 1972-1980, doi: 10.1109/ICDCS.2017.61.
-
-
-# 关于区块链解决各行业挑战的工业领域影响：
-
-
-# 关于Web3分布式系统中的问题：
-
 
 ## 2024/9/5
 ### Zuo W, et al. Set in stone: Analysis of an immutable web3 social media platform WWW'23
 
-# 一个在基于Web3的去中心化社交网络上进行社会计算与社交图结构分析的数据挖掘工作
+一个在基于Web3的去中心化社交网络上进行社会计算与社交图结构分析的数据挖掘工作：
 
-# 解释了社交活动与经济影响的关系、Web3社交网络的独特属性；基于memo.cash对所谓的“Web3去中心化”社交网络的去中心化的真实性进行研究
+进行了首次大规模分析，覆盖了317.8K篇帖子和2.57百万用户行为。
+
+显示了货币（BCH）财富与各种用户互动之间的关系。由于所有社交行为都需要支付交易费用，这导致财富较多的用户更加积极。
+
+探讨了平台上讨论的常见主题和交换的内容。由于平台是不可变的，内容不能被删除，研究者探讨了未经审查的内容传播的风险，发现有显著数量的恶意URL（6.5%）。
+
+揭示了平台上进行的交易。显示memo.cash与更广泛的BCH金融交易紧密相连。用户之间交换了大量资金（6.75百万美元），主要是通过“打赏”帖子。
+
+解释了社交活动与经济影响的关系、Web3社交网络的独特属性；基于memo.cash对所谓的“Web3去中心化”社交网络的去中心化的真实性进行研究
